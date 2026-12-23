@@ -4,9 +4,9 @@ Use [视频交付核对清单](delivery-checklist.md) as the mandatory per-proje
 
 ## Editing version
 
-- DESIGN.md and the EDL record classic or premium-v2.1 according to the user's wording. Both 精剪视频 and 精剪视频2.1 select premium-v2.1 with black-gold styling. Existing revisions may retain premium-v2 or premium-v2.1-experimental.
+- DESIGN.md and the EDL record classic, premium-v2.1 or explicitly requested premium-v2.2 according to the user's wording. Both 精剪视频 and 精剪视频2.1 select premium-v2.1 with black-gold styling. Existing revisions may retain premium-v2 or premium-v2.1-experimental.
 - Classic retains moving full-frame A-roll and the original background except for the user-approved stock-only video scenes in references/broll-sourcing.md. Every information card, screenshot, photograph, or diagram is a bounded floating overlay (`mode: overlay`); no full-screen replacement, opaque full-canvas panel, globally darkened/blurred explainer background, or presenter PiP is used without an explicit user exception. Inspect the densest graphic frame as well as entries and exits.
-- Apply the house-style and human-reset checks below to classic. For premium-v2.1, use references/premium-v2.1.md and its inherited foundations for visual checks; legacy premium-v2 uses references/premium-v2.md; shared fidelity, captions, export, and cover checks still apply.
+- Apply the house-style and human-reset checks below to classic. For premium-v2.1, use references/premium-v2.1.md and its inherited foundations for visual checks; premium-v2.2 adds the checks in [Premium 2.2](premium-v2.2.md); legacy premium-v2 uses references/premium-v2.md; shared fidelity, captions, export, and cover checks still apply.
 - Premium-v2 includes meaningful full-frame appearances of the actual speaker, planned around the hook, judgments, breathing room, transitions, and close; picture-in-picture alone does not substitute for those beats. Verify the selected rhythm in the EDL and final playback without enforcing an arbitrary time ratio.
 
 ## Source and color

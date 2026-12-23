@@ -1,7 +1,7 @@
 # Video Packaging Project
 
-- editMode: [classic / premium-v2.1; preserve recorded legacy modes for revisions]
-- Visual authority: [classic: style-system.md / premium: premium-v2.1.md, premium-v2.md and premium-finishing.md]
+- editMode: [classic / premium-v2.1 / explicit premium-v2.2; preserve recorded legacy modes for revisions]
+- Visual authority: [classic: style-system.md / premium: premium-v2.1.md, premium-v2.md and premium-finishing.md; add premium-v2.2.md only for 2.2]
 - Use only the selected mode's tokens; cover design remains separate.
 
 ## Style Prompt

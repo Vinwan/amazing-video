@@ -2,7 +2,7 @@
 
 ## Mandatory cover workflow for all three editing modes
 
-Complete this workflow for every full classic (简洁剪视频) and premium-v2.1 (精剪视频 / 精剪视频2.1) package, including legacy premium revisions, unless the user explicitly excludes the cover. The cover uses a faithful real-frame reference, a large topic-specific title, and a visual that conveys the story. The [technology-cover reference](../assets/cover-reference-tech-brands.png) and [creator-cover reference](../assets/cover-reference-creator-grid.png) illustrate hierarchy, title clearance, and recognizable subject elements. Choose a palette and setting for the current story.
+Complete this workflow for every full classic (简洁剪视频) and premium-v2.1 (精剪视频 / 精剪视频2.1) package, including 2.2 and legacy premium revisions, unless the user explicitly excludes the cover. The cover uses a faithful real-frame reference, a large topic-specific title, and a visual that conveys the story. The [technology-cover reference](../assets/cover-reference-tech-brands.png) and [creator-cover reference](../assets/cover-reference-creator-grid.png) illustrate hierarchy, title clearance, and recognizable subject elements. Choose a palette and setting for the current story.
 
 ### Plan → production → acceptance
 

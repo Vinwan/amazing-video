@@ -10,14 +10,15 @@ Read [视频交付核对清单](references/delivery-checklist.md) at the start o
 ## Scope and mode first
 
 Determine the requested task before loading tool skills. Diagnosis is read-only; captions-only stops after verified captions; cover-only never rerenders the video. Full packaging in classic and premium-v2.1 must complete the same [matching cover workflow](references/cover.md) before delivery. Default to both 3:4 portrait and 4:3 landscape covers (width:height); follow explicit requests for a different set or no cover.
-There are two current modes. Persist `editMode` in DESIGN.md and the EDL. New premium projects use `premium-v2.1`.
+Persist `editMode` in DESIGN.md and the EDL. New premium projects use `premium-v2.1` unless 2.2 is explicitly requested.
 
 | Request | editMode | Visual authority |
 | --- | --- | --- |
 | 剪口播视频 / 简洁剪视频 / 简单剪视频 / 经典版 / 之前的方式 | classic | [Classic](references/style-system.md): continuous full-frame presenter; bounded floating cards, screenshots and clips only |
+| 2.2精剪视频 / 精剪视频2.2 / 精剪2.2 (explicit only) | premium-v2.2 | [Premium 2.2](references/premium-v2.2.md) adds three visual treatments to 2.1; full-screen cards keep the approved premium style. |
 | 精剪视频 / 精剪版 / 精剪视频黑金版 / 优美视频 / 精剪视频2.1 / 精剪2.1 / 2.1 | premium-v2.1 | [Premium 2.1](references/premium-v2.1.md), with [black-gold foundations](references/premium-v2.md). Use full-frame presenter cards for sparse information and explanation canvases for complex content. |
 
-The user validated 2.1 and promoted it to the default premium workflow on 2026-11-11. Both “精剪视频” and “精剪视频2.1” select the same workflow. Load the 2.1 reference for every new premium project. Its density-based presentation rules govern sparse scenes, while the inherited foundations govern complex explanations.
+Match explicit 2.2 before generic “精剪视频”. For 2.2 load references/premium-v2.2.md alongside 2.1. The user validated 2.1 and promoted it to the default premium workflow on 2026-11-11. Both “精剪视频” and “精剪视频2.1” select the same workflow. Load the 2.1 reference for every new premium project. Its density-based presentation rules govern sparse scenes, while the inherited foundations govern complex explanations.
 
 For existing projects, preserve recorded `premium-v2` or `premium-v2.1-experimental` modes and their approved presentation unless the user requests migration. An explicit request for legacy 2.0 uses `premium-v2` and its reference. The old “2.1实验版” phrase is an alias for current 2.1 when creating a new project.
 
